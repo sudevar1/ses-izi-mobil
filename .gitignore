@@ -1,0 +1,5 @@
+.venv/
+onizlemeler/
+__pycache__/
+node_modules/
+.expo/

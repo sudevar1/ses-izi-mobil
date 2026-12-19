@@ -1,0 +1,13 @@
+# Projede kullanılan kütüphaneler
+pandas
+numpy
+requests
+tqdm
+librosa
+soundfile
+scikit-learn
+streamlit>=1.68
+plotly
+# 6_soz_esle.py için (isteğe bağlı)
+faster-whisper
+rapidfuzz
