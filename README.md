@@ -1,8 +1,10 @@
 # Ses İzi - Türkçe Şarkı Öneri Uygulaması
 
 Ses İzi, şarkıları sadece seslerine (tempo, frekans, tını) bakarak karşılaştıran bir öneri uygulaması. Projenin bir web sürümü (Streamlit) bir de mobil sürümü (React Native, Expo) var.
-
 Veri Madenciliği dersi için dört kişi olarak hazırladık.
+
+
+
 <img width="250" height="300" alt="image" src="https://github.com/user-attachments/assets/98eeee6c-eb60-4baa-b532-fdb10ab27560" />
 <img width="250" height="300" alt="image" src="https://github.com/user-attachments/assets/74c5abb3-fbde-4449-aa0d-e73111cfb624" />
 <img width="250" height="300" alt="image" src="https://github.com/user-attachments/assets/dbcf5c7b-4b04-4abd-af69-03c789d69969" />
